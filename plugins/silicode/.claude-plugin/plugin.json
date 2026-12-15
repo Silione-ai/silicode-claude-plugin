@@ -1,0 +1,21 @@
+{
+  "name": "silicode",
+  "version": "1.0.0",
+  "description": "SiliCode for Claude Code: write, verify, debug and optimize Verilog/SystemVerilog RTL with simulators, synthesis and equivalence checking on SiliCode's servers.",
+  "author": {
+    "name": "Silione",
+    "url": "https://silicode.ai"
+  },
+  "homepage": "https://silicode.ai",
+  "keywords": [
+    "fpga",
+    "rtl",
+    "verilog",
+    "systemverilog",
+    "vhdl",
+    "hardware",
+    "eda"
+  ],
+  "privacyPolicyUrl": "https://silicode.ai/privacy",
+  "icon": ".claude-plugin/icon.png"
+}

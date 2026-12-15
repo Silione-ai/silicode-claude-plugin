@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "silicode": {
+      "type": "http",
+      "url": "https://silicode.ai/mcp"
+    }
+  }
+}

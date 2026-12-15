@@ -1,0 +1,16 @@
+{
+  "name": "silicode",
+  "owner": { "name": "Silione", "url": "https://silicode.ai" },
+  "metadata": {
+    "description": "SiliCode plugins for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "silicode",
+      "source": "./plugins/silicode",
+      "description": "Write, verify, debug and optimize Verilog/SystemVerilog RTL with SiliCode.",
+      "category": "development",
+      "homepage": "https://silicode.ai"
+    }
+  ]
+}
