@@ -17,5 +17,6 @@
     "eda"
   ],
   "privacyPolicyUrl": "https://silicode.ai/privacy",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "license": "MIT"
 }
