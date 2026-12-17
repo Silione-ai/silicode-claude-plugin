@@ -7,6 +7,7 @@
     "url": "https://silicode.ai"
   },
   "homepage": "https://silicode.ai",
+  "repository": "https://github.com/Silione-ai/silicode-claude-plugin",
   "keywords": [
     "fpga",
     "rtl",
