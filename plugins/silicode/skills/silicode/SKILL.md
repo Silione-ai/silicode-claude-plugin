@@ -28,4 +28,5 @@ SiliCode runs RTL work on its own servers: an agent that writes the design and a
 - Say whether the design passed its testbench, and quote the end of the simulation output.
 - Optimization numbers are synthesis estimates, not a vendor timing report.
 - If a run is refused for credit, pass on the message and the link it gives.
+- If a run is refused because the free runs are used up or the connector pass has ended, pass on the message and the activation link it gives. Do not retry until the user says they have activated it.
 - `view_in_browser` links to the full thread on the SiliCode website.

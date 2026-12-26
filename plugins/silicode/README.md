@@ -16,6 +16,11 @@ The first time Claude uses a SiliCode tool, your browser opens to
 [silicode.ai](https://silicode.ai). Sign in (or create an account) and choose
 **Connect**. Runs use your SiliCode plan and credit.
 
+Installing is free, and every account gets three free runs from Claude Code.
+After that, activate the monthly Claude Code connector at
+[silicode.ai/billing/claude-code](https://silicode.ai/billing/claude-code); it
+works with any SiliCode plan, and runs still use your credit.
+
 ## What you get
 
 | | |
@@ -51,7 +56,9 @@ Silione. That server is the only destination.
   opens the SiliCode MCP server, never other parts of your account, and you can
   revoke it by disconnecting (below).
 - **Cost:** every run uses your SiliCode plan or credit, and takes minutes.
-  Claude tells you when it starts one. You can stop a run at any time.
+  Claude tells you when it starts one. You can stop a run at any time. Starting
+  runs needs the monthly Claude Code connector after the account's three free
+  runs; see [silicode.ai/pricing](https://silicode.ai/pricing).
 - **Retention:** uploaded projects and run results are kept in your SiliCode
   account until you delete the chat or the account, or until they expire after a
   period of inactivity. Details are in the privacy policy.

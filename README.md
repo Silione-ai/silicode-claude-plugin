@@ -18,6 +18,11 @@ The first time Claude uses a SiliCode tool, your browser opens to
 [silicode.ai](https://silicode.ai). Sign in (or create an account) and choose
 **Connect**. Runs use your SiliCode plan and credit.
 
+Installing is free, and every account gets three free runs from Claude Code.
+After that, activate the monthly Claude Code connector at
+[silicode.ai/billing/claude-code](https://silicode.ai/billing/claude-code); it
+works with any SiliCode plan, and runs still use your credit.
+
 ## What you get
 
 | | |
