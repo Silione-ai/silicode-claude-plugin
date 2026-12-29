@@ -1,5 +1,6 @@
 {
   "name": "silicode",
+  "displayName": "SiliCode",
   "version": "1.0.1",
   "description": "SiliCode for Claude Code: write, verify, debug and optimize Verilog/SystemVerilog RTL with simulators, synthesis and equivalence checking on SiliCode's servers.",
   "author": {
@@ -18,6 +19,7 @@
     "eda"
   ],
   "privacyPolicyUrl": "https://silicode.ai/privacy",
+  "termsOfServiceUrl": "https://silicode.ai/terms",
   "icon": ".claude-plugin/icon.png",
   "license": "MIT"
 }
