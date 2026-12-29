@@ -1,6 +1,6 @@
 ---
 description: Make a working RTL design smaller or faster with SiliCode, with an equivalence proof
-argument-hint: [area | speed | balanced] [what to focus on]
+argument-hint: "[area | speed | balanced] [what to focus on]"
 ---
 
 Use SiliCode to optimize this design: $ARGUMENTS
